@@ -127,6 +127,11 @@ Because no ports were open, Nmap could not identify any running services.
 # 📷 Screenshots
 
 Project screenshots are available inside the **screenshots** folder.
+Below are screenshots showing the different stages of the network scanning exercise.
+</> Markdown
+### 1. Confirming Nmap Installation 
+
+![Nmap Version](screenshots/nmap-version.png.png)
 
 ---
 
