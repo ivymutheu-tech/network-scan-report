@@ -12,6 +12,7 @@ The objective was to learn how to:
 - Scan TCP ports
 - Detect running services
 - Interpret Nmap scan results
+- cybersecurity documentation
 
 This project was completed as part of my cybersecurity learning journey while building hands-on practical skills.
 
