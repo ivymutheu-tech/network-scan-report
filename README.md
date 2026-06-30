@@ -131,7 +131,7 @@ Below are screenshots showing the different stages of the network scanning exerc
 </> Markdown
 ### 1. Confirming Nmap Installation 
 
-![Nmap Version](screenshots/nmap-version.png.png)
+![Nmap Version](screenshots/01-nmap-version.png.png)
 
 ---
 
