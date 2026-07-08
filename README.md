@@ -18,7 +18,7 @@ This project was completed as part of my cybersecurity learning journey while bu
 
 ---
 
-# 🛠 Lab Environment
+# Lab Environment
 
 | Component | Details |
 |-----------|---------|
